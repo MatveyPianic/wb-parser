@@ -1,4 +1,4 @@
-# Wildberries API Data Parser (Test Task)
+# Wildberries API Data Parser 
 
 Консольное приложение на Laravel для автоматического сбора, пагинации и синхронизации данных из API маркетплейса (доходы, продажи, заказы, склады) с сохранением в СУБД MySQL.
 
