@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  # Наш Laravel проект (PHP)
+  app:
+    image: chialab/php:8.2-fpm
+    container_name: wb_parser_app
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - ./:/var/www
+    networks:
+      - wb_network
+
+  # База данных MySQL
+  db:
+    image: mysql:8.0
+    container_name: wb_parser_db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: wb_parser
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_USER: wb_user
+      MYSQL_PASSWORD: wb_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - wb_network
+
+networks:
+  wb_network:
+    driver: bridge
+
+volumes:
+  db_data:
