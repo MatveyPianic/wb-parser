@@ -17,7 +17,7 @@
 * **Port**: `3306`
 * **Database**: `bp56xcijdrnss3hiv6cy`
 * **Username**: `u70kmv6qdujjlklg`
-* **Password**: *(Пароль отправлен в личные сообщения из соображений безопасности)*
+* **Password**: `Y6KSo54xxH8E3QNX47oN`
 
 ### Названия таблиц:
 * `wb_incomes` — Поступления (Incomes)
